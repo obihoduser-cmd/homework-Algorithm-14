@@ -201,7 +201,7 @@ int main() {
 }
 ```
 <br><br>
-<img width="908" height="705" alt="image" src="https://github.com/user-attachments/assets/6946c546-0862-436c-82ed-b65088d691ad" />
+<img width="705" height="777" alt="image" src="https://github.com/user-attachments/assets/dd9adb74-5481-4b0c-b1ae-ff1e1df03299" />
 <br>Рисунок 4 - Результат выполнения кода
 <br>
 **Контрольные вопросы:**
